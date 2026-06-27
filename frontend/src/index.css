@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-darkBg text-white font-poppins m-0 p-0 overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-darkCard backdrop-blur-md border border-white/10 shadow-lg rounded-2xl transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-500/20;
+  }
+  
+  .btn-gradient {
+    @apply bg-gradient-to-r from-purple-600 to-indigo-600 text-white font-medium py-3 px-6 rounded-full transition-all duration-300 hover:shadow-[0_0_15px_rgba(138,43,226,0.5)] hover:scale-105 active:scale-95;
+  }
+
+  .btn-outline {
+    @apply border-2 border-purple-500 text-purple-400 font-medium py-3 px-6 rounded-full transition-all duration-300 hover:bg-purple-500 hover:text-white bg-transparent;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-indigo-400;
+  }
+}
+
+/* Custom Scrollbar for Chatbot etc */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a24;
+}
+::-webkit-scrollbar-thumb {
+  background: #4b0082;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8a2be2;
+}
